@@ -28,7 +28,7 @@ An example of such an update message is:
 ```
 To cancel this stream, use the [[Cancel an Incoming Stream]] call.  
 
-Also after the initial entries have been received, (and that can be zero), a final "portfolio_stats" message is received, example:
+Also after the initial entries have been received, (even if there were zero of these), a final "portfolio_stats" message is received, example:
 ```
 { portfolio_stats: batch_count: 6, number_of_sold_bets: 1 }
 ```
