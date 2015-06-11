@@ -6,28 +6,8 @@ In the formal call definitions in document we'll usually leave off the double-qu
 
 ## Protocol
 
-- [Cancel an Incoming Stream](#https://github.com/binary-com/binary-live-api/wiki/Cancel-an-Incoming-Stream)  
-- [Get List of Active Symbols](#get-list-of-active-symbols)  
-
-___
-### Cancel an Incoming Stream
-Immediately cancel the real-time stream of messages with id ID.
-
-*Send*  
-```
-{ forget: ID }
-```
-*Receive*  
-```
-(there is no response to this message)
-```
-eg
-```
-{
-  "forget": "32cffb874ad34cc2e9e3b73d733ec38f"
-}
-```
-
+- [[Cancel an Incoming Stream]]  
+- [[Get List of Active Symbols]]
 ___
 ### Get List of Active Symbols
 Retrieve a single object containing all symbol definitions, keyed BY "display_name" (the user-facing symbol title) or "symbol" (the internal symbol code).
