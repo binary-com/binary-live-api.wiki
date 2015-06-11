@@ -1,4 +1,3 @@
-### Cancel an Incoming Stream
 Immediately cancel the real-time stream of messages with id ID.
 
 *Send*  
