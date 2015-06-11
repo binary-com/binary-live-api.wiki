@@ -30,7 +30,5 @@ HIT_COUNT is the count of contracts available (i.e. the length of the 'available
 
 *Example*
 ```
-{
-  "contracts_for": "GBP/AUD"
-}
+ws.send(JSON.stringify({"contracts_for": "GBP/AUD"}));
 ```
