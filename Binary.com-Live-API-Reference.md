@@ -6,7 +6,7 @@ In the formal call definitions in document we'll usually leave off the double-qu
 
 ## Protocol
 
-- [Cancel an Incoming Stream](#cancel-an-incoming-stream)  
+- [Cancel an Incoming Stream](#https://github.com/binary-com/binary-live-api/wiki/Cancel-an-Incoming-Stream)  
 - [Get List of Active Symbols](#get-list-of-active-symbols)  
 
 ___
