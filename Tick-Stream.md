@@ -19,3 +19,8 @@ The stream message will contain an epoch value and a quote value, showing latest
 }
 ```
 The id field here is a stream id that can be used to cancel this stream using the [[Cancel An Incoming Stream]] reqeust.
+
+*Example*
+```
+ws.send(JSON.stringify({"ticks": "R_100"}));
+```
