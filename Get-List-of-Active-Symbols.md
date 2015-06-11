@@ -4,6 +4,8 @@ Retrieve a single object containing all symbol definitions, keyed BY "display_na
 *Send*  
 ```
 { active_symbols: BY }
+
+where BY is 'display_name' or 'symbol'
 ```
 *Receive*  
 ```
