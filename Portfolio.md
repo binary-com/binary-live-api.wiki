@@ -17,7 +17,7 @@ For each portfolio entry, (i.e. an open contract), an initial message will provi
   spot: "1.12329", spot_time: "1434044307", symbol: "frxEURUSD"
 }
 ```
-The id here is a handle that identifies this contract.  Update messages will arrive identified by this handle, to update any of the pricing information in that contract.  This is how a front-end can monitor in real time the spot price and the "sell price" that allows the trader to sell back the contract.  To cancel this stream, use the [Forget] call.
+The id here is a handle that identifies this contract.  Update messages will arrive identified by this handle, to update any of the pricing information in that contract.  This is how a front-end can monitor in real time the spot price and the "sell price" that allows the trader to sell back the contract.  To cancel this stream, use the [Cancel an Incoming Stream] call.
 
 Also after the initial entries have been received, (and that can be zero), a final "portfolio_stats" message is received, example:
 ```
