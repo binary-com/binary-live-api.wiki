@@ -17,7 +17,7 @@ quoted_currency_symbol: "USD",
 spot: "35.60", spot_age: 60380049, spot_time: "1373399998",
 symbol: "USATNT", symbol_type: "individualstock" }
 ```
-eg
+*Example*
 ```
 {
   "active_symbols": "display_name"
