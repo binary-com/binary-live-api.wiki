@@ -24,6 +24,8 @@ ws.send(JSON.stringify({"offerings": 1}));
 ```
 The output is large.  We have trimmed the example output below to just those offerings relevant to the Brazlian Index.
 ```
+"offerings": {
+  "hit_count": 4,
   "offerings":  [
      {
       "market": "Indices",
@@ -87,7 +89,6 @@ The output is large.  We have trimmed the example output below to just those off
       ]
     }
   ],
-  "hit_count": 4,
   "selectors":  {
     "market":  {
       "Indices": 4
@@ -161,4 +162,5 @@ The output is large.  We have trimmed the example output below to just those off
       "(n/a)": 4
     }
   }
+}
 ```
