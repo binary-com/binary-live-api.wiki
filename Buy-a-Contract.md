@@ -32,3 +32,8 @@ Where
 -  trx_id is a binary.com internal transaction identifier.
 -  start_time is an epoch value showing the expected start time of the contract.
 -  purchase_time is an epoch value showing the transaction purchase time.
+
+*Example*
+```
+ws.send(JSON.stringify({"buy": "e3604eb75c33a598f4981ceda5fb94dd"}));
+```
