@@ -28,3 +28,8 @@ Where
 -  sold_for is the actual effected sale price.
 -  fmb_id is the binary.com internal contract identifier for the sold contract.
 -  trx_id is a binary.com internal transaction identifier for the sale transaction.
+
+*Example*
+```
+ws.send(JSON.stringify({"sell": "045dee728d91cd60f9315318fc8e4239"}));
+```
