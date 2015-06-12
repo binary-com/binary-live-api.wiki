@@ -1,4 +1,4 @@
-Buy a Contract
+Buy a Contract identified from a previous [[Get Price]] call.  The update stream for this contract proposal will be automatically cancelled.
 
 *Send*  
 ```
