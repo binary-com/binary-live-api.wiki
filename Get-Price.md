@@ -38,12 +38,13 @@ An immediate return message will echo back the proposal fields and will provide 
   spot_time: "1434123496"
 }
 ```
-The id here is a server-generated stream identifier for this new contract proposal.  From this point on, a stream of update messages will arrive in real time, at a frequency of up to 1 per second.   An update message looks like this example:
+The id here is a server-generated stream identifier for this new contract proposal.  From this point on, a stream of update messages will arrive in real time, at a frequency of up to 1 per second.   An update message will contain a subset of the initial fields, and so it looks like this example:
 ```
 {
   id: "76c7ff959cb2043c8447ed04df82b8ee",  
   ask_price: "5.14",
   spot: "6497.68",
-  spot_time: "1434123498"
+  spot_time: "1434123498",
+  /* .. others as above */
 }
 ```
