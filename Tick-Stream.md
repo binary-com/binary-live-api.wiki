@@ -22,5 +22,5 @@ The id field here is a stream id that can be used to cancel this stream using th
 
 *Example*
 ```
-ws.send(JSON.stringify({"ticks": "R_100"}));
+ws.send(JSON.stringify({ticks: "R_100"}));
 ```
