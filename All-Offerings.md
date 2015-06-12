@@ -20,7 +20,7 @@ The SELECTORS structure is a summary of the frequency of all contract parameters
 
 *Example*
 ```
-ws.send(JSON.stringify({"offerings": 1}));
+ws.send(JSON.stringify({offerings: 1}));
 ```
 The output is large.  We have trimmed the example output below to just those offerings relevant to the Brazlian Index.
 ```
