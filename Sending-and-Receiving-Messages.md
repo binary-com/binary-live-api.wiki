@@ -1,4 +1,3 @@
-## Sending and Receiving Messages
 
 All movement of data in both directions is done with structured JSON-encoded data.  This means that all field name identifiers, and most field values, will be double-quoted in the encoded data.  You can avoid the tedious problem of constructing your own JSON strings by invoking the built-in JSON.stringify method on an in-line Javascript object.  
 
