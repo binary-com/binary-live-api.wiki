@@ -11,6 +11,6 @@ Immediately cancel the real-time stream of messages with id ID.
 ```
 *Example*
 ```
-ws.send(JSON.stringify({"forget": "045dee728d91cd60f9315318fc8e4239"}));
+ws.send(JSON.stringify({forget: "045dee728d91cd60f9315318fc8e4239"}));
 ```
 
