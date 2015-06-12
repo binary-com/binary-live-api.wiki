@@ -26,9 +26,9 @@ A message with transaction results is received.  An example:
 }
 ```
 Where
-  balance_after is the new account balance after completion of the purchase.
-  buy_price is the actual effected purchase price.
-  fmb_id is a binary.com internal contract identifier.
-  trx_id is a binary.com internal transaction identifier.
-  start_time is an epoch value showing the expected start time of the contract.
-  purchase_time is an epoch value showing the transaction purchase time.
+-  balance_after is the new account balance after completion of the purchase.  
+-  buy_price is the actual effected purchase price.
+-  fmb_id is a binary.com internal contract identifier.
+-  trx_id is a binary.com internal transaction identifier.
+-  start_time is an epoch value showing the expected start time of the contract.
+-  purchase_time is an epoch value showing the transaction purchase time.
