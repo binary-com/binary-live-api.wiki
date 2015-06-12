@@ -35,5 +35,5 @@ Where
 
 *Example*
 ```
-ws.send(JSON.stringify({"buy": "e3604eb75c33a598f4981ceda5fb94dd"}));
+ws.send(JSON.stringify({buy: "e3604eb75c33a598f4981ceda5fb94dd"}));
 ```
