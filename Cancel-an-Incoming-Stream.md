@@ -9,9 +9,8 @@ Immediately cancel the real-time stream of messages with id ID.
 ```
 (there is no response to this message)
 ```
-eg
+*Example*
 ```
-{
-  "forget": "32cffb874ad34cc2e9e3b73d733ec38f"
-}
+ws.send(JSON.stringify({"forget": "045dee728d91cd60f9315318fc8e4239"}));
 ```
+
