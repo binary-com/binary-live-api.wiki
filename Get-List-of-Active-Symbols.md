@@ -21,5 +21,5 @@ symbol: "USATNT", symbol_type: "individualstock" }
 ```
 *Example*
 ```
-ws.send(JSON.stringify({"active_symbols": "display_name"}));
+ws.send(JSON.stringify({active_symbols: "display_name"}));
 ```
