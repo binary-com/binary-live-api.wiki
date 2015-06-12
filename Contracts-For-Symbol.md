@@ -28,5 +28,5 @@ where
 
 *Example*
 ```
-ws.send(JSON.stringify({"contracts_for": "GBP/AUD"}));
+ws.send(JSON.stringify({contracts_for: "GBP/AUD"}));
 ```
