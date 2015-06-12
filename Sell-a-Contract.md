@@ -1,4 +1,4 @@
-Sell a Contract as identified from a previous Portfolio call.  The update-stream for this contract will be automatically cancelled.
+Sell a Contract as identified from a previous [[Portfolio]] call.  The update-stream for this contract will be automatically cancelled.
 
 *Send*  
 ```
