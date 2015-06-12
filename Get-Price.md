@@ -48,3 +48,17 @@ The id here is a server-generated stream identifier for this new contract propos
   /* .. others as above */
 }
 ```
+*Example*
+```
+   var proposal = {
+     proposal: 1,
+     amount_val: 10,
+     basis: "payout",
+     contract_type: "CALL",
+     currency: "USD",
+     duration: "900",
+     duration_unit: "s",
+     symbol: "R_100"
+   };
+   ws.send(JSON.Stringify(proposal));
+```
