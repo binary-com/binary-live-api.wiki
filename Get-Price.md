@@ -24,7 +24,9 @@ Other contract types may require additional fields to be supplied.  These are:
    date_start:   EPOCH    // this is the start-time as an epoch value; required for start-later contracts
 }
 ```
-*Receive*  
+
+*Receive*
+
 An immediate return message will echo back the proposal fields and will provide sufficient information to describe and price the proposed contract.  For example:
 ```
 {
