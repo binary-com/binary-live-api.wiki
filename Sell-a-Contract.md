@@ -1,4 +1,4 @@
-Sell a Contract
+Sell a Contract as identified from a previous Portfolio call.  The update-stream for this contract will be automatically cancelled.
 
 *Send*  
 ```
@@ -8,7 +8,7 @@ Sell a Contract
 }
 ```
 Where  
-- ID is the id received from a [[Portfolio]] call  
+- ID is the id received from the [[Portfolio]] call  
 - PRICE is the price being offered to sell this contract.  This should normally match the last bidded price seen in Portfolio updates, or it can be 0 or missing, which means "sell at market".  In fact all sales are "at market", hence if this value is supplied, and the market price for sell-back of the given contract has gone up, the sale will be made at the higher price.  It will be rejected with an error message if the market price has moved down.  So this field allows the buyer to nominate a minimum expected price for the sale.
 
 *Receive*  
