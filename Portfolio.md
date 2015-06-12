@@ -34,3 +34,7 @@ Also after the initial entries have been received, (even if there were zero of t
 ```
 This shows the total number of portfolio entries that were sent, and it also gives the number of contracts that are no longer in the portfolio because it was possible to settle them immediately on this call.
 
+*Example*
+```
+ws.send(JSON.stringify({portfolio: 1}));
+```
